@@ -68,3 +68,29 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# React Login & Dashboard Project
+
+This is a React project to practice a **simple login page** and a **dashboard page** with React Router and React Bootstrap.
+
+## Features
+
+### Login Page
+- Users can enter email and password
+- Basic validation for empty fields
+- Redirects to dashboard page after login
+
+### Dashboard Page
+- Simple dashboard display after login
+
+## Technologies Used
+- React
+- React Router DOM
+- React Bootstrap
+
+## How to Run
+1. Clone the repository
+2. Run `npm install` to install dependencies
+3. Run `npm start` to start the development server
+4. Open [http://localhost:3000](http://localhost:3000) to view in your browser
